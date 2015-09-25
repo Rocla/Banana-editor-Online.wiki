@@ -12,3 +12,7 @@
 ## [jQuery UI](http://jqueryui.com)
 
 - jQuery UI is a curated set of user interface interactions, effects, widgets, and themes built on top of the jQuery JavaScript Library.
+
+## [EasyUI](http://www.jeasyui.com/index.php)
+
+- jQuery EasyUI framework helps you build your web pages easily.
