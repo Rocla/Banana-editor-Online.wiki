@@ -1,5 +1,8 @@
 ## 25.09.2014
 
+- Updated the README
+- Created and updated the Wiki
+- Added new tool: jQuery UI
 - Created a gh-pages branch for a live website
 - Commit and push local to Github
 - Created the Github repository
