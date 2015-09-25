@@ -1,5 +1,3 @@
-# State of art
-
 ## [Shdr](http://shdr.bkcore.com)
 
 - Shdr is an online ESSL (GLSL) shader editor, viewer and validator powered by WebGL.
