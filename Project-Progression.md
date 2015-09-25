@@ -1,6 +1,6 @@
 ## 25.09.2014
 
-- Started version 0.0.1
+- Started version [0.0.1](https://github.com/Rocla/banana-editor-online/wiki/Versions)
 - Updated the README
 - Created and updated the Wiki
 - Added new tool: jQuery UI
