@@ -11,3 +11,4 @@ Play with it [live](http://rocla.github.io/banana-editor-online/).
 - [[Project Progression]]
 - [[Getting Started]]
 - [[Shortcuts]]
+- [[Versions & Changelog]]
