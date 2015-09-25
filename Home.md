@@ -9,3 +9,5 @@ Play with it [live](http://rocla.github.io/banana-editor-online/).
 - [[Tools]]
 - [[State of art]]
 - [[Project Progression]]
+- [[Getting Started]]
+- [[Shortcuts]]
