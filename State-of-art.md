@@ -27,3 +27,7 @@
 ## [Light Table](http://lighttable.com)
 
 - Desktop editor with live visualization of the compiled GLSL.
+
+## [Codepen](http://codepen.io)
+
+- It is an HTML, CSS, and JavaScript code editor in your browser with instant previews of the code you see and write. It is a searchable trove of your own creations, and a world of other people's creations. A place to troubleshoot, to teach, to learn, to test, and to grow.
