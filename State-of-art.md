@@ -16,10 +16,14 @@
 
 ## [Tern](http://ternjs.net)
 
-- Tern is a stand-alone code-analysis engine for JavaScript.
+- Tern is a stand-alone code analysis engine for JavaScript.
 - It is intended to be used with a code editor plugin to enhance the editor's support for intelligent JavaScript editing.
 
 ## [The Scripted code editor](https://github.com/scripted-editor/scripted)
 
 - Scripted is a fast and lightweight code editor with an initial focus on JavaScript editing.
 - Scripted is a browser based editor and the editor itself is served from a locally running Node.js server instance.
+
+## [Light Table]http://lighttable.com
+
+- Desktop editor with live visualization of the compiled GLSL.
