@@ -24,6 +24,6 @@
 - Scripted is a fast and lightweight code editor with an initial focus on JavaScript editing.
 - Scripted is a browser based editor and the editor itself is served from a locally running Node.js server instance.
 
-## [Light Table]http://lighttable.com
+## [Light Table](http://lighttable.com)
 
 - Desktop editor with live visualization of the compiled GLSL.
