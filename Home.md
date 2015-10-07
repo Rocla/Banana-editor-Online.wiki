@@ -5,6 +5,7 @@ Play with it [live](http://rocla.github.io/banana-editor-online/).
 
 # Index
 
+- [[Specifications]]
 - [[Features]]
 - [[Tools]]
 - [[State of art]]
