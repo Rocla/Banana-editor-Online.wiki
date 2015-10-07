@@ -1,4 +1,14 @@
-## 25.09.2014
+## 07.10.2015
+
+- Made a specification page on the wiki
+- Live editor tweakings
+
+## 30.09.2015
+
+- Finished a prototype of live editing for JS and HTML
+
+
+## 25.09.2015
 
 - Started version [0.0.1](https://github.com/Rocla/banana-editor-online/wiki/Versions)
 - Updated the README
@@ -9,7 +19,7 @@
 - Created the Github repository
 - Added the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
 
-## 24.09.2014
+## 24.09.2015
 
 - Advanced state of art
 - Tools selected: JQuery and jQWidgets
