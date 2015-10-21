@@ -1,24 +1,22 @@
 # Objectives
 
-The project has for goal to build a web application to edit and interpreter online the HTML5, CSS3, JS, and GLSL languages.
+Create an android Soul on your smartphone. Model it and teach it by interacting with it. Fly out your android soul into a real android such as Nao. Watch the soul possessing the body and taking life. Continue to interact with it. Cut the twine and force the soul to come back into your smartphone.
 
 # Expectations
 
-At the end of the project, Wednesday 20th January, the code will be delivered with a report, as well has a presentation of 20 mins.
+At the end of the project, Thursday 21th January, the code will be delivered with a user namual, as well has a presentation of 15 mins and a demo of 10 mins.
 
 ## The calendar:
 
-- 24th September:
- - Project validation
-
-- 7th October:
+- 22th October:
  - Specifications delivery
  - Project Fire Up
 
-- For the 20th January:
+- For the 21th January:
  - End of project
- - Presentation
- - Project Report
+ - Project delivery
+ - Presentation & Demo
+ - User Manual
 
 # Detailed Specifications
 
@@ -26,26 +24,8 @@ Please check out the [[features]] for a complete view of the game structure.
 
 ## Primary
 
-- Colors for the variables and language methods
-- Live editing
-- Display the render of the code into a window
-- Auto-completion
-- Type detector
-- Templates and Examples
-- Multiple windows, multiple files or/and renderings at the same time
-- Help
-- Commented and Documented <3
-- Open source
+- 
 
 ## Secondary
 
-- Export projects
-- Banana touch (funny stuff)
-- User preferences: save windows' positions, and the work
-- Suggestion for current line
-- Shortcuts
-- GLSL live compilation
-- GLSL errors display
-- Syntax checker for JS, HTML, CSS, GLSL
-- Menus
-- Tabs
+- 
